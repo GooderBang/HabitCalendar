@@ -6,9 +6,9 @@
 
 ## 下载安装
 
-**最新版本：v0.1.5**
+**最新版本：v0.1.6**
 
-- 直接下载：[HabitCalendar_0.1.5_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.5/HabitCalendar_0.1.5_x64-setup.exe)
+- 直接下载：[HabitCalendar_0.1.6_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.6/HabitCalendar_0.1.6_x64-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/habit-calendar-releases/releases)
 
 系统要求：Windows 10 / Windows 11 64 位。
@@ -25,6 +25,12 @@
 软件为纯本地程序，不联网、不修改系统设置，也不需要关闭系统安全防护。
 
 ## 更新记录
+
+### v0.1.6
+- 循环事项通知提醒新增两种方式：「提醒一次」可指定具体年月日与时分，到点提醒一次；「循环提醒」每到打卡日当天在指定时分提醒
+- 循环事项提醒时间精确到分钟（去掉秒）；当天已打卡则不再提醒
+- 左侧事项详情按提醒方式显示对应提醒文案；旧提醒数据自动兼容为循环提醒
+- 备份导出/导入同步支持提醒方式字段，兼容旧备份
 
 ### v0.1.5
 - 删除事项不再弹出确认框，也不再出现「撤销删除」提示，点击删除立即生效
