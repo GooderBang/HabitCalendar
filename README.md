@@ -1,14 +1,14 @@
 # 事项日历打卡（HabitCalendar）
 
-长期循环事项 + 当天事项的 Windows 桌面日历打卡工具，支持到点系统通知提醒、多种提示音、系统托盘与开机自启动。纯本地单机运行，不联网、不上传数据。
+长期循环事项 + 当天事项的 Windows 桌面日历打卡工具，支持到点系统通知提醒、多种提示音、系统托盘与开机自启动、回收箱。纯本地单机运行，不联网、不上传数据。
 
 > 本仓库仅用于发布安装包，不包含源代码。
 
 ## 下载安装
 
-**最新版本：v0.1.4**
+**最新版本：v0.1.5**
 
-- 直接下载：[HabitCalendar_0.1.4_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.4/HabitCalendar_0.1.4_x64-setup.exe)
+- 直接下载：[HabitCalendar_0.1.5_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.5/HabitCalendar_0.1.5_x64-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/habit-calendar-releases/releases)
 
 系统要求：Windows 10 / Windows 11 64 位。
@@ -25,6 +25,13 @@
 软件为纯本地程序，不联网、不修改系统设置，也不需要关闭系统安全防护。
 
 ## 更新记录
+
+### v0.1.5
+- 删除事项不再弹出确认框，也不再出现「撤销删除」提示，点击删除立即生效
+- 新增「回收箱」页面（顶部「回收箱」按钮进入）
+  - 分为「循环事项」「当天事项」两个分类，删除的事项按原分类保存，并显示删除时间
+  - 每条支持「恢复」和「彻底删除」
+  - 顶部「一键清空」可一次清空回收箱里的全部事项
 
 ### v0.1.4
 - 安装器与卸载器全中文界面，显示名「事项日历打卡」，英文名 HabitCalendar
