@@ -6,9 +6,9 @@
 
 ## 下载安装
 
-**最新版本：v0.1.9**
+**最新版本：v0.1.10**
 
-- 直接下载：[HabitCalendar_0.1.9_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.9/HabitCalendar_0.1.9_x64-setup.exe)
+- 直接下载：[HabitCalendar_0.1.10_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.10/HabitCalendar_0.1.10_x64-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/habit-calendar-releases/releases)
 
 系统要求：Windows 10 / Windows 11 64 位。
@@ -25,6 +25,14 @@
 软件为纯本地程序，不联网、不修改系统设置，也不需要关闭系统安全防护。
 
 ## 更新记录
+
+### v0.1.10
+- 当天事项支持「提前完成」：未来日期的事项（如 deadline 类）可提前点击「完成」，打卡记录在事项当天并显示绿色完成，不记为补卡；未来日期仍不显示「补卡」按钮
+- 已提前完成的事项，到事项当天不再弹出提醒
+
+### v0.1.9
+- 取消点击空白遮罩关闭弹窗/面板，避免误触（设置、编辑、当天事项面板、过期事项面板、归档、回收箱、归档确认框）
+- 保留各弹窗显式关闭/取消/完成按钮与 Esc 逐层关闭
 
 ### v0.1.9
 - 取消点击空白遮罩关闭弹窗/面板，避免误触（设置、编辑、当天事项面板、过期事项面板、归档、回收箱、归档确认框）
