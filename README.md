@@ -6,9 +6,9 @@
 
 ## 下载安装
 
-**最新版本：v0.1.6**
+**最新版本：v0.1.8**
 
-- 直接下载：[HabitCalendar_0.1.6_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.6/HabitCalendar_0.1.6_x64-setup.exe)
+- 直接下载：[HabitCalendar_0.1.8_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.8/HabitCalendar_0.1.8_x64-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/habit-calendar-releases/releases)
 
 系统要求：Windows 10 / Windows 11 64 位。
@@ -25,6 +25,14 @@
 软件为纯本地程序，不联网、不修改系统设置，也不需要关闭系统安全防护。
 
 ## 更新记录
+
+### v0.1.8
+- 当天事项面板：所有事项（过去 / 今天 / 未来 / 已打卡）均可编辑
+- 当天事项面板：已打卡事项新增「归档」按钮，点击后进入归档页
+- 当天事项面板：未来日期的未完成事项不显示「完成 / 补卡」，仅保留「编辑 / 删除」
+
+### v0.1.7
+- 当天事项面板：未来日期的事项隐藏「完成 / 补卡」按钮，避免超前打卡或补卡
 
 ### v0.1.6
 - 循环事项通知提醒新增两种方式：「提醒一次」可指定具体年月日与时分，到点提醒一次；「循环提醒」每到打卡日当天在指定时分提醒
