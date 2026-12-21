@@ -8,8 +8,8 @@
 
 **最新版本：v0.1.10**
 
-- 直接下载：[HabitCalendar_0.1.10_x64-setup.exe](https://github.com/GooderBang/habit-calendar-releases/releases/download/v0.1.10/HabitCalendar_0.1.10_x64-setup.exe)
-- 全部版本：[Releases 页面](https://github.com/GooderBang/habit-calendar-releases/releases)
+- 直接下载：[HabitCalendar_0.1.10_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.10/HabitCalendar_0.1.10_x64-setup.exe)
+- 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11 64 位。
 
