@@ -6,9 +6,9 @@
 
 ## 下载安装
 
-**最新版本：v0.1.10**
+**最新版本：v0.1.11**
 
-- 直接下载：[HabitCalendar_0.1.10_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.10/HabitCalendar_0.1.10_x64-setup.exe)
+- 直接下载：[HabitCalendar_0.1.11_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.11/HabitCalendar_0.1.11_x64-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11 64 位。
@@ -26,6 +26,10 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+
+### v0.1.11
+- 修复循环事项「隔 N 天」逻辑：隔 N 天为两个打卡日之间空 N 天（每 N+1 天一次），如隔 1 天 = 隔天一次、隔 2 天 = 每 3 天一次
+- 编辑弹窗切换到「隔 N 天」时默认值为 1（隔天一次）
 
 ### v0.1.10
 - 当天事项支持「提前完成」：未来日期的事项（如 deadline 类）可提前点击「完成」，打卡记录在事项当天并显示绿色完成，不记为补卡；未来日期仍不显示「补卡」按钮
