@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.1.14**
+**最新版本：v0.1.15**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.1.14_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.14/HabitCalendar_0.1.14_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.1.14_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.14/HabitCalendar_0.1.14_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.1.15_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.15/HabitCalendar_0.1.15_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.1.15_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.15/HabitCalendar_0.1.15_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -27,6 +27,12 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+### v0.1.15
+- 顶部「设置」按钮左侧新增带颜色的文字入口「查看使用引导」，设置页移除「使用帮助」板块
+- 使用引导新增「当天事项重复通知」引导与示例：每隔 45 分钟提醒起身活动
+- 使用引导新增系统通知权限引导，可直接点按钮打开 Windows 通知设置
+- 设置中「跟随系统浅色/深色」更名为「跟随系统」
+
 ### v0.1.14
 - 首次打开软件时，根据屏幕尺寸自动设置合适窗口大小（27 寸 2K 屏约 1510×943），之后仍可自由调整并记住
 - 当天事项新增「重复通知」：到点后每隔 N 分钟再提醒一次（1~720 分钟，默认 45 分钟），直到完成打卡或当天结束
