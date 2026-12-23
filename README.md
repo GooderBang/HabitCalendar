@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.1.11**
+**最新版本：v0.1.13**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.1.11_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.11/HabitCalendar_0.1.11_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.1.11_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.11/HabitCalendar_0.1.11_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.1.13_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.13/HabitCalendar_0.1.13_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.1.13_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.13/HabitCalendar_0.1.13_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -28,7 +28,12 @@
 
 ## 更新记录
 
-### v0.1.11
+### v0.1.13
+- 新增首次启动用户引导：4 步认识循环事项 / 当天事项，重点介绍「循环打卡 + 到点提醒」
+- 引导最后一页可一键创建示例循环事项「周一小组例会」（每周一 9:00 循环提醒，内容：行政部全体人员）
+- 引导看完或跳过后不再打扰；设置页「使用帮助 → 查看使用引导」可随时重看
+
+### v0.1.13
 - 修复循环事项「隔 N 天」逻辑：隔 N 天为两个打卡日之间空 N 天（每 N+1 天一次），如隔 1 天 = 隔天一次、隔 2 天 = 每 3 天一次
 - 编辑弹窗切换到「隔 N 天」时默认值为 1（隔天一次）
 
