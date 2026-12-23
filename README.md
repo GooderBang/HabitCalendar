@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.1.15**
+**最新版本：v0.2.0**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.1.15_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.15/HabitCalendar_0.1.15_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.1.15_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.1.15/HabitCalendar_0.1.15_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.2.0_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.0/HabitCalendar_0.2.0_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.0_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.0/HabitCalendar_0.2.0_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -27,6 +27,12 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+### v0.2.0
+- 完善使用引导「分钟级循环提醒」页：标题与说明重写，示例明确为“每45分钟提醒起身活动”
+- 引导、设置、编辑、当天事项面板、过期事项面板、归档、回收箱、确认弹窗尺寸整体优化，随窗口自适应缩放，内容显示更完整
+- 日期选择器改为精致紧凑的小卡片，在日期行下方就地展开（位于通知提醒上方），循环事项与当天事项均生效
+- 修复日期选择器星期表头显示异常的问题
+
 ### v0.1.15
 - 顶部「设置」按钮左侧新增带颜色的文字入口「查看使用引导」，设置页移除「使用帮助」板块
 - 使用引导新增「当天事项重复通知」引导与示例：每隔 45 分钟提醒起身活动
