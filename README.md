@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.2.0**
+**最新版本：v0.2.1**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.2.0_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.0/HabitCalendar_0.2.0_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.0_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.0/HabitCalendar_0.2.0_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.2.1_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.1/HabitCalendar_0.2.1_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.1_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.1/HabitCalendar_0.2.1_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
