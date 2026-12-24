@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.2.1**
+**最新版本：v0.2.2**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.2.1_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.1/HabitCalendar_0.2.1_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.1_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.1/HabitCalendar_0.2.1_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.2.2_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.2/HabitCalendar_0.2.2_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.2_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.2/HabitCalendar_0.2.2_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -27,6 +27,13 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+### v0.2.2
+- 新增打卡统计页（顶部「统计」按钮）：本月完成率、本月打卡次数、最长连击；最近 26 周打卡热力图；连续达标排行；本月各事项完成情况
+- 托盘右键菜单新增「＋ 新建当天事项」「今日待完成」：不打开窗口也能随手记一件事
+- 保存事项增加输入校验：名称必填、结束日期不早于开始日期、「每周几」至少选一天、「隔 N 天」1~365 天，不通过会在弹窗里红字提示原因
+- 导入备份改为二次确认；导入前自动把当前数据备份到数据目录（`backup_before_import_时间.json`），误导入也能找回
+- 数据结构加入版本号，导入、移入回收箱、彻底删除等批量写入改为事务，中途失败不会留下半套数据
+
 ### v0.2.1
 - 打开软件后窗口自动居中显示在屏幕中间（按显示器可用区域居中，自动避开任务栏）
 - 限制多开：重复双击桌面快捷方式不再新开第二个窗口，而是把已开着的窗口唤醒到前台（隐藏到托盘、最小化都能拉出来）
