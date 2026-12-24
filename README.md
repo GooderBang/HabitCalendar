@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.2.3**
+**最新版本：v0.2.4**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.2.3_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.3/HabitCalendar_0.2.3_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.3_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.3/HabitCalendar_0.2.3_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.2.4_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.4/HabitCalendar_0.2.4_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.4_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.4/HabitCalendar_0.2.4_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -27,6 +27,12 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+### v0.2.4
+- 日历顶部重新排布：月份切换「◀ 2026 年 12 月 ▶ 本月」居中显示，事项名与规则移到左上角，图例留在右上角，顶部一行看完所有信息
+- 倒计时横幅重新设计：左侧沙漏图标 + 红色「距离截止」+ 加粗截止日期，右侧「还剩 N 天」，三段文字底边严格对齐；剩 7 天以内整组转红
+- 倒计时横幅与日历之间的间距收窄一半，日历可视区域更大
+- 日历中截止日期那一天的日期数字标红，一眼就能找到截止日
+
 ### v0.2.3
 - 新增循环事项「倒计时」：勾选「有结束日期」后可再勾「在右侧日历顶部显示倒计时」，把结束日期当作截止时间
 - 选中带倒计时的事项时，右侧日历顶部显示醒目横幅：⏳ 距离截止 日期 + 大号剩余天数；剩 7 天以内转红提醒，过期显示「已过期 N 天」
