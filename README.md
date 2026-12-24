@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.2.2**
+**最新版本：v0.2.3**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.2.2_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.2/HabitCalendar_0.2.2_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.2_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.2/HabitCalendar_0.2.2_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.2.3_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.3/HabitCalendar_0.2.3_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.3_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.3/HabitCalendar_0.2.3_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -27,6 +27,13 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+### v0.2.3
+- 新增循环事项「倒计时」：勾选「有结束日期」后可再勾「在右侧日历顶部显示倒计时」，把结束日期当作截止时间
+- 选中带倒计时的事项时，右侧日历顶部显示醒目横幅：⏳ 距离截止 日期 + 大号剩余天数；剩 7 天以内转红提醒，过期显示「已过期 N 天」
+- 取消「有结束日期」会自动关闭倒计时；当天事项不提供倒计时
+- 移除上一版的打卡统计页（顶部「统计」按钮与整页一并拿掉）
+- 数据结构升到 schema_version 3，老数据自动补齐字段，旧备份仍可正常导入
+
 ### v0.2.2
 - 新增打卡统计页（顶部「统计」按钮）：本月完成率、本月打卡次数、最长连击；最近 26 周打卡热力图；连续达标排行；本月各事项完成情况
 - 托盘右键菜单新增「＋ 新建当天事项」「今日待完成」：不打开窗口也能随手记一件事
