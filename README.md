@@ -6,10 +6,10 @@
 
 ## 下载安装
 
-**最新版本：v0.2.4**
+**最新版本：v0.2.5**
 
-- 64 位（一般电脑选这个）：[HabitCalendar_0.2.4_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.4/HabitCalendar_0.2.4_x64-setup.exe)
-- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.4_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.4/HabitCalendar_0.2.4_x86-setup.exe)
+- 64 位（一般电脑选这个）：[HabitCalendar_0.2.5_x64-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.5/HabitCalendar_0.2.5_x64-setup.exe)
+- 32 位（32 位系统或老办公电脑选这个）：[HabitCalendar_0.2.5_x86-setup.exe](https://github.com/GooderBang/HabitCalendar/releases/download/v0.2.5/HabitCalendar_0.2.5_x86-setup.exe)
 - 全部版本：[Releases 页面](https://github.com/GooderBang/HabitCalendar/releases)
 
 系统要求：Windows 10 / Windows 11（32 位 / 64 位）；32 位安装包在 32 位和 64 位系统上都能运行。
@@ -27,6 +27,11 @@
 软件为纯本地程序，不联网、不修改系统设置，可以放心使用，因为没有证书，所以需要关闭系统智能应用控制。
 
 ## 更新记录
+### v0.2.5
+- 循环事项新增「缺卡」状态：过期了既没打卡也没补卡的日期，用紫色 ✗ 缺卡标出，和已完成（绿）、补卡（红）、计划（灰）、今日（蓝）一眼区分
+- 日历右上角图例同步更新，悬停缺卡日期会提示「缺卡：当天未打卡，可点击补卡」，点一下即可补卡
+- 左下角事项详情新增缺卡统计「✗ 缺卡 N 次」，自动累计这个事项从开始日期到现在漏掉的天数
+
 ### v0.2.4
 - 日历顶部重新排布：月份切换「◀ 2026 年 12 月 ▶ 本月」居中显示，事项名与规则移到左上角，图例留在右上角，顶部一行看完所有信息
 - 倒计时横幅重新设计：左侧沙漏图标 + 红色「距离截止」+ 加粗截止日期，右侧「还剩 N 天」，三段文字底边严格对齐；剩 7 天以内整组转红
